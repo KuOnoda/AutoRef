@@ -12,11 +12,9 @@
   <a href="https://opensource.org/licenses/MIT">
     <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg">
   </a>
-  <a href="https://paperswithcode.co/api/v1/papers/2609.35530/leaderboard-badge-link?eval=44862">
-    <img alt="Papers with Code: SOTA on MultiBanana" src="https://paperswithcode.co/api/v1/papers/2609.35530/leaderboard-badge.svg?eval=44862&live=1">
+  <a href="https://paperswithcode.co/api/v1/papers/2609.35530/leaderboard-badge-link?eval=44862"><img alt="Papers with Code: rank on MultiBanana" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpaperswithcode.co%2Fapi%2Fv1%2Fevaluations%2F44862&query=%24.best_rank&prefix=%23&label=MultiBanana&logo=paperswithcode&logoColor=21CBCE&labelColor=24292E&color=16837a">
   </a>
-  <a href="https://paperswithcode.co/api/v1/papers/2609.35530/leaderboard-badge-link?eval=44863">
-    <img alt="Papers with Code: SOTA on OmniContext" src="https://paperswithcode.co/api/v1/papers/2609.35530/leaderboard-badge.svg?eval=44863&live=1">
+  <a href="https://paperswithcode.co/api/v1/papers/2609.35530/leaderboard-badge-link?eval=44863"><img alt="Papers with Code: rank on OmniContext" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpaperswithcode.co%2Fapi%2Fv1%2Fevaluations%2F44863&query=%24.best_rank&prefix=%23&label=OmniContext&logo=paperswithcode&logoColor=21CBCE&labelColor=24292E&color=16837a">
   </a>
 </p>
 
