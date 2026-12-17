@@ -2,6 +2,8 @@
 
 # AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation
 
+**ICLR 2027** · [OpenReview](https://openreview.net/forum?id=e8sL4CCesk)
+
 <b>Yuta Oshima*, Ku Onoda*, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, Hiroki Furuta</b><br>
 (*equal contribution)
 
