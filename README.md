@@ -24,7 +24,7 @@
 
 ## 🌏 Overview
 
-https://github.com/user-attachments/assets/a8f48ca1-16ff-4375-b833-854b3b91e774
+https://github.com/user-attachments/assets/863e9c24-5dae-46c3-80c6-57f1fba75d20
 
 **AutoRef** is the first **harness optimization** method for image generation. Keeping both the image generator and the reasoning model frozen without any training, a coding agent automatically rewrites and optimizes the surrounding program (the harness) that orchestrates them. Because VLM evaluation scores for image generation are inherently noisy, AutoRef combines **Task Separation**—splitting tasks for agent feedback and candidate selection—with **Beam Search**, which retains multiple top candidates at each iteration to prevent promising harnesses from being discarded and ensure robust search.
 
